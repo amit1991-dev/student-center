@@ -1,0 +1,22 @@
+// vite.config.js
+import { sveltekit } from "file:///home/ubuntu/student_center/node_modules/@sveltejs/kit/src/exports/vite/index.js";
+import { defineConfig } from "file:///home/ubuntu/student_center/node_modules/vite/dist/node/index.js";
+var vite_config_default = defineConfig({
+  ssr: {
+    noExternal: ["three"]
+  },
+  plugins: [sveltekit()],
+  server: {
+    expose: true,
+    port: 12e3,
+    strictPort: false
+  },
+  preview: {
+    port: 12e3,
+    strictPort: false
+  }
+});
+export {
+  vite_config_default as default
+};
+//# sourceMappingURL=data:application/json;base64,ewogICJ2ZXJzaW9uIjogMywKICAic291cmNlcyI6IFsidml0ZS5jb25maWcuanMiXSwKICAic291cmNlc0NvbnRlbnQiOiBbImNvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9kaXJuYW1lID0gXCIvaG9tZS91YnVudHUvc3R1ZGVudF9jZW50ZXJcIjtjb25zdCBfX3ZpdGVfaW5qZWN0ZWRfb3JpZ2luYWxfZmlsZW5hbWUgPSBcIi9ob21lL3VidW50dS9zdHVkZW50X2NlbnRlci92aXRlLmNvbmZpZy5qc1wiO2NvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9pbXBvcnRfbWV0YV91cmwgPSBcImZpbGU6Ly8vaG9tZS91YnVudHUvc3R1ZGVudF9jZW50ZXIvdml0ZS5jb25maWcuanNcIjtpbXBvcnQgeyBzdmVsdGVraXQgfSBmcm9tICdAc3ZlbHRlanMva2l0L3ZpdGUnO1xuaW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAndml0ZSc7XG5cbmV4cG9ydCBkZWZhdWx0IGRlZmluZUNvbmZpZyh7XG5cdHNzcjoge1xuXHRcdG5vRXh0ZXJuYWw6IFsndGhyZWUnXSxcblx0ICB9LFxuXHRwbHVnaW5zOiBbc3ZlbHRla2l0KCldLFxuXHRzZXJ2ZXI6IHtcblx0XHRleHBvc2U6dHJ1ZSxcblx0XHRwb3J0OiAxMjAwMCxcblx0XHRzdHJpY3RQb3J0OiBmYWxzZSxcblx0fSxcblxuXHRwcmV2aWV3OiB7XG5cdFx0cG9ydDogMTIwMDAsXG5cdFx0c3RyaWN0UG9ydDogZmFsc2UsXG5cdH1cbn0pO1xuIl0sCiAgIm1hcHBpbmdzIjogIjtBQUFtUSxTQUFTLGlCQUFpQjtBQUM3UixTQUFTLG9CQUFvQjtBQUU3QixJQUFPLHNCQUFRLGFBQWE7QUFBQSxFQUMzQixLQUFLO0FBQUEsSUFDSixZQUFZLENBQUMsT0FBTztBQUFBLEVBQ25CO0FBQUEsRUFDRixTQUFTLENBQUMsVUFBVSxDQUFDO0FBQUEsRUFDckIsUUFBUTtBQUFBLElBQ1AsUUFBTztBQUFBLElBQ1AsTUFBTTtBQUFBLElBQ04sWUFBWTtBQUFBLEVBQ2I7QUFBQSxFQUVBLFNBQVM7QUFBQSxJQUNSLE1BQU07QUFBQSxJQUNOLFlBQVk7QUFBQSxFQUNiO0FBQ0QsQ0FBQzsiLAogICJuYW1lcyI6IFtdCn0K
